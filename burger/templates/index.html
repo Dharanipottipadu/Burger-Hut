@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Hut - The Ultimate Burger Experience</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a1a1a;
+            color: #f3f4f6;
+            scroll-behavior: smooth;
+        }
+        .text-shadow-custom {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        .hero-bg {
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMF_3up91dQKYHFsNMAd73hYoM79_f56JlQw&s');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(2px);
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Hero Section -->
+    <!-- This section creates a full-screen header with a background image and a prominent title. -->
+    <header id="home" class="hero-bg min-h-screen flex items-center justify-center text-center p-4">
+        <!-- The content container is styled with a dark, semi-transparent background to make the text pop. -->
+        <div class="rounded-3xl p-8 md:p-12 lg:p-16 max-w-4xl mx-auto transition-all duration-500 hover:scale-105">
+            <!-- Main heading for the brand name, using a vibrant color and custom text shadow for a dramatic effect. -->
+            <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-[#FACC15] text-shadow-custom mb-4 leading-tight">
+                BURGER HUT
+            </h1>
+            <!-- A subheading to describe the brand's mission. -->
+            <p class="text-lg md:text-xl lg:text-2xl font-medium text-gray-200 mb-8 max-w-2xl mx-auto">
+                Crafting the ultimate burger experience, one bite at a time.
+            </p>
+            <!-- A call-to-action button with a gradient background and hover effects. -->
+            <a href="#menu" class="bg-gradient-to-r from-[#DC2626] to-[#FACC15] text-white font-bold py-3 px-8 rounded-full shadow-lg hover:shadow-xl transform hover:scale-110 transition-all duration-300 ease-in-out inline-block">
+                Explore Our Menu
+            </a>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-black bg-opacity-80 backdrop-blur-sm shadow-lg">
+        <div class="container mx-auto px-4 py-3 flex justify-center space-x-6 sm:space-x-10">
+            <a href="#home" class="text-white font-medium hover:text-[#FACC15] transition-colors duration-300">Home</a>
+            <a href="#menu" class="text-white font-medium hover:text-[#FACC15] transition-colors duration-300">Menu</a>
+            <a href="#about" class="text-white font-medium hover:text-[#FACC15] transition-colors duration-300">About Us</a>
+            <a href="#contact" class="text-white font-medium hover:text-[#FACC15] transition-colors duration-300">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20 px-4 md:px-8 lg:px-12 bg-[#1f1f1f]">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-[#FACC15] mb-12">Our Most Loved Burgers</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
+                <!-- Burger Card 1 -->
+                <div class="bg-[#2a2a2a] rounded-xl shadow-lg p-6 transform hover:-translate-y-2 transition-transform duration-300">
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/023/809/530/small/a-flying-burger-with-all-the-layers-ai-generative-free-photo.jpg" alt="The Classic Burger" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="text-2xl font-bold text-white mb-2">The Classic</h3>
+                    <p class="text-gray-300 text-sm mb-4">A timeless favorite with fresh beef patty, crisp lettuce, tomato, and our secret sauce.</p>
+                    <span class="text-xl font-bold text-[#DC2626]">$9.99</span>
+                </div>
+                <!-- Burger Card 2 -->
+                <div class="bg-[#2a2a2a] rounded-xl shadow-lg p-6 transform hover:-translate-y-2 transition-transform duration-300">
+                    <img src="https://wickedkitchen.com/wp-content/uploads/2022/05/Wicked-jalapeno-burger.jpeg" alt="Spicy Chili Burger" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="text-2xl font-bold text-white mb-2">Chili Fire</h3>
+                    <p class="text-gray-300 text-sm mb-4">Ignite your taste buds with this fiery burger packed with jalapeños and spicy chili.</p>
+                    <span class="text-xl font-bold text-[#DC2626]">$11.49</span>
+                </div>
+                <!-- Burger Card 3 -->
+                <div class="bg-[#2a2a2a] rounded-xl shadow-lg p-6 transform hover:-translate-y-2 transition-transform duration-300">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-l7xOQmKJFmZoR-AKgaRJVkFN6i6MuY8MSA&s" alt="Bacon Melt Burger" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="text-2xl font-bold text-white mb-2">Bacon Melt</h3>
+                    <p class="text-gray-300 text-sm mb-4">An irresistible combination of crispy bacon, melted cheddar cheese, and caramelized onions.</p>
+                    <span class="text-xl font-bold text-[#DC2626]">$12.99</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 md:px-8 lg:px-12 bg-[#1a1a1a]">
+        <div class="container mx-auto flex flex-col lg:flex-row items-center justify-between gap-12">
+            <div class="lg:w-1/2">
+                <img src="https://thumbs.dreamstime.com/b/floating-fresh-ingredients-beef-burger-floating-fresh-ingredients-beef-burger-over-black-background-fresh-salad-98989862.jpg" alt="Fresh ingredients" class="rounded-2xl shadow-xl w-full h-auto">
+            </div>
+            <div class="lg:w-1/2 text-center lg:text-left">
+                <h2 class="text-3xl md:text-4xl font-bold text-[#FACC15] mb-6">Our Promise: Quality and Taste</h2>
+                <p class="text-gray-300 mb-6 leading-relaxed">
+                    At Burger Hut, we believe a great burger starts with the best ingredients. We source our beef locally, bake our buns fresh daily, and hand-pick the freshest vegetables. Every burger is made to order with passion and precision.
+                </p>
+                <p class="text-gray-300 leading-relaxed">
+                    Our team is dedicated to providing not just a meal, but an experience. We're proud to serve our community and share our love for great food. Come see what makes us different!
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Special Offer Section -->
+    <section id="offer" class="py-20 px-4 md:px-8 lg:px-12 bg-cover bg-center" style="background-image: url('https://placehold.co/1920x400/2a2a2a/facc15?text=Limited+Time+Offer');">
+        <div class="container mx-auto text-center bg-black bg-opacity-60 p-8 rounded-3xl backdrop-blur-sm shadow-2xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-[#FACC15] mb-4">Limited Time Special!</h2>
+            <p class="text-lg md:text-xl text-gray-200 mb-6">Get a free side of fries with any burger order over $10!</p>
+            <button id="claimOfferBtn" class="bg-gradient-to-r from-[#FACC15] to-[#DC2626] text-black font-bold py-3 px-8 rounded-full shadow-lg hover:shadow-xl transform hover:scale-110 transition-all duration-300 ease-in-out">
+                Claim Offer
+            </button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 md:px-8 lg:px-12 bg-[#1f1f1f] text-center">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-[#FACC15] mb-8">Visit Us Today!</h2>
+            <div class="flex flex-col md:flex-row justify-center items-center md:items-start gap-12">
+                <div class="bg-[#2a2a2a] rounded-xl p-8 shadow-xl max-w-sm w-full">
+                    <h3 class="text-xl font-semibold mb-4 text-white">Location</h3>
+                    <p class="text-gray-300">123 Burger Blvd, Cityville, FL 12345</p>
+                    <p class="text-gray-300 mt-2">Phone: (555) 555-5555</p>
+                </div>
+                <div class="bg-[#2a2a2a] rounded-xl p-8 shadow-xl max-w-sm w-full">
+                    <h3 class="text-xl font-semibold mb-4 text-white">Hours</h3>
+                    <p class="text-gray-300">Mon - Sat: 11:00 AM - 10:00 PM</p>
+                    <p class="text-gray-300 mt-2">Sunday: 12:00 PM - 9:00 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-8 px-4 text-center">
+        <div class="container mx-auto text-gray-400">
+            <p>&copy; 2023 Burger Hut. All rights reserved.</p>
+            <div class="mt-4 flex justify-center space-x-4">
+                <a href="#" class="hover:text-white transition-colors duration-300">Facebook</a>
+                <a href="#" class="hover:text-white transition-colors duration-300">Instagram</a>
+                <a href="#" class="hover:text-white transition-colors duration-300">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Message Box Modal (Alternative to alert) -->
+    <div id="messageBox" class="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4 hidden z-50">
+        <div class="bg-[#1a1a1a] p-8 rounded-xl shadow-2xl max-w-lg w-full text-center">
+            <h3 class="text-2xl font-bold text-white mb-4">Offer Claimed!</h3>
+            <p class="text-gray-300 mb-6">Your offer has been saved. Please show this to the cashier when you order to receive your free fries!</p>
+            <button id="closeMessageBoxBtn" class="bg-[#DC2626] text-white font-bold py-2 px-6 rounded-full hover:bg-red-700 transition-colors duration-300">
+                Close
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Get the offer claim button and message box elements
+        const claimOfferBtn = document.getElementById('claimOfferBtn');
+        const messageBox = document.getElementById('messageBox');
+        const closeMessageBoxBtn = document.getElementById('closeMessageBoxBtn');
+
+        // Show the message box when the button is clicked
+        claimOfferBtn.addEventListener('click', () => {
+            messageBox.style.display = 'flex';
+        });
+
+        // Hide the message box when the close button is clicked
+        closeMessageBoxBtn.addEventListener('click', () => {
+            messageBox.style.display = 'none';
+        });
+    </script>
+</body>
+</html>
